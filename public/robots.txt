@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /open
+Disallow: /pixel.gif
+Sitemap: https://mill-city-coffee-cafe-dallas-demo.up.railway.app/sitemap.xml
