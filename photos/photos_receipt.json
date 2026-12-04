@@ -1,0 +1,55 @@
+{
+ "slug": "mill-city-coffee-cafe-dallas",
+ "biz": "Mill City Coffee Cafe",
+ "matched_name": "Mill City Coffee Cafe",
+ "matched_addr": "3719 Spring Ave, Dallas, TX 75210",
+ "fid": "0x864ea3006e7907fd:0x408ae9e280459e3a",
+ "source": "instagram-own-account",
+ "ig_account": "millcitycoffeecafe (profile: 'Coffee, Community, Culture... 3719 Spring Avenue Dallas, Texas 75210'); amir = headhunchoamir/MR2700 (co-owner)",
+ "google_listing_note": "GBP listing 'Mill City Coffee' 3719 Spring Ave Dallas TX 75210 EXISTS (fid 0x864ea3006e7907fd:0x408ae9e280459e3a, overlap 1.0) but carries 0 photos — shop opened 2026-12-02, two days pre-harvest; DETAIL_PB + place-page HTML both photo-empty. FB page: none found. Sources fell to IG per card order.",
+ "harvested": "2026-12-04T02:32:41-0800",
+ "count": 4,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/940391146_18100755020657575_1064377797677492298_n.jpg?stp=c258.0.777.776a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DD0B35SVencQ7kNvwG6jOwa&_nc_oc=AdoPix3aB8Ijs6uUYM3ZsmAlSkjEG82dNv6UfXWmVYh76mgiHvga9P_ANkUjCKafGr7Hx7Ss_DFYOZqpJVkI1swZ&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=wDnujqR5bL28CtJ7GmnNGw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXnP9a3NZ50doWH4HDfJPJnw9c-_6gOanTFu_-wYcqWDg&oe=6B185BA8",
+   "post": "https://www.instagram.com/p/DgagOpkiavN/",
+   "bytes": 38674,
+   "w": 640,
+   "h": 639,
+   "sha256": "de3e5722e0b475dd",
+   "note": "instagram.com/p/DgagOpkiavN (MillCityCoffeeCafe own account, Dec 1 2026) — interior: counter/POS, framed MILL CITY CAFE sign, green-gold walls"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/941611125_18100991267657575_6937821355745540833_n.jpg?stp=c604.0.1815.1814a_dst-jpg_e35_s640x640_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OZCkqnS91jsQ7kNvwGvpCYm&_nc_oc=AdpTl0FWkb1mjZkRLFiZ_ZoEDwtKfSojhZHnDYGQJzbRrpmLHvaz4mDRxnQx7RNm6T-t3FIaPHFQD-LexxMqzlJF&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=Vf9P7gmYxP7uUpl9s6Q4jg&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUdvE38HBmeSI5uki_9Hxk6k1hPrnNRvn_5QTggNe382g&oe=6B186BE7",
+   "post": "https://www.instagram.com/p/DggDKn0S8Pb/",
+   "bytes": 42803,
+   "w": 640,
+   "h": 640,
+   "sha256": "97218344bcea40ad",
+   "note": "instagram.com/p/DggDKn0S8Pb (MillCityCoffeeCafe own account, Dec 3 2026) — interior: digital menu boards, brew equipment, cups"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/939728033_18656878141062161_5703782394169293161_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-0-AEVjJ04IQ7kNvwHPlc6s&_nc_oc=AdoX_H3uSprZ5xbWmSWLdPY9G4ncDm4PRmXuzOz8MGzyotfNYTvskKbHxf7vFwIhg4TTLyKxFkz9vxp6KupsdTwV&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=gK0WrGwuCTSkZTgo8td3vg&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQXQPO2HE4qbZGWQ-TzzX8K_ofYNUC9af3VAhsh7gZH_Lg&oe=6B185024",
+   "post": "https://www.instagram.com/p/DgeEJlujIO6/",
+   "bytes": 36270,
+   "w": 480,
+   "h": 640,
+   "sha256": "fc516dd7ad978b6e",
+   "note": "instagram.com/p/DgeEJlujIO6 (headhunchoamir/MR2700 — co-owner Amir Lucky, card source 3) — grand-opening ribbon-cutting at the 3719 storefront (address number visible)"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/915525605_18099702785657575_2459121442477804395_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=I6WdwaLk75cQ7kNvwEy9_f9&_nc_oc=Adp9nOuCboi9LDZioXL2FDP53CmuvH5DmhiJqAnvMxVG_VMCo8E6cQuF5yygm_qPp5za3rNyRqGLVNSc0XVFxeP0&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=E5dNA-DkwrtXiAG6zaVGow&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUYXiSBDw8KMerxA1lQWXKFfNA_fjkJ57mYK6WuG6ncdA&oe=6B184C83",
+   "post": "https://www.instagram.com/p/DgDajWoNWtg/",
+   "bytes": 36398,
+   "w": 360,
+   "h": 640,
+   "sha256": "cc25d8eadbe3b11d",
+   "note": "instagram.com/reel/DgDajWoNWtg (MillCityCoffeeCafe own account, Nov 22 2026) — interior dining seating, windows, green-gold trim"
+  }
+ ],
+ "vision_checks": "all 4 vision-verified: no other business name in frame; dec1 sign reads MILL CITY CAFE (shop's own post, interior matches dec3/nov22 green-gold); amir-welcome shows 3719 + COFF sign fragment + ribbon-cutting; nov22-wip has reel play-button overlay"
+}
